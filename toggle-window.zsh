@@ -24,6 +24,7 @@ usage () {
   "  $this firefox firefox firefox-bin" \
   "  $this glide-bin glide-glide" \
   "  $this ghostty" \
+  "  $this kwi org.kde.kwi" \
   "  $this librewolf" \
   "  $this rio" \
   "  $this strawberry" \
