@@ -37,7 +37,7 @@ usage () {
   return 1
 }
 
-if [[ ! $1 ]] || [[ $1 == --* ]]  usage
+if [[ ! $1 ]] || [[ $1 == -* ]]  usage
 
 launch_cmd=(${(z)1})
 wm_class=${2:-$1}
